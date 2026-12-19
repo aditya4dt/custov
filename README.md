@@ -7,7 +7,9 @@ The goal is to showcase strong analytical thinking, technical skills, and the ab
 
 📂 Dataset
 
-The dataset contains customer purchase data (or replace with your dataset description).
+The dataset (`customer_shopping_behavior.csv`) contains customer shopping behavior and transaction records in **USD**.
+
+> **Note:** The raw CSV file is not tracked in this repository. Download the Customer Shopping Behavior dataset (e.g., from Kaggle) and place it as `customer_shopping_behavior.csv` in the project root before running the notebook.
 
 It includes columns such as demographic details, purchase behavior, product categories, and transaction information.
 
@@ -84,7 +86,9 @@ Created a PPT-style presentation using Gamma to convey insights visually for sta
 
 📊 Dashboard Preview
 
-(Add a screenshot or link to your Power BI dashboard if available.)
+![Power BI Dashboard](Dashboard/Dashboard.png)
+
+> **Note:** Ensure currency values in `Customer Behavior.pbix` are formatted in **USD (`$`)** to match the source dataset.
 
 📈 Results & Insights
 
@@ -100,35 +104,38 @@ Younger age groups show higher engagement with digital payment methods.
 
 ▶️ How to Run the Project
 1. Clone the Repository
-git clone <your-repo-link>
-cd project-folder
+git clone https://github.com/aditya4dt/custov.git
+cd "Customer Shopping Behavior Analysis"
 
 2. Install Required Python Packages
-pip install -r requirements.txt
+```bash
+pip install pandas numpy matplotlib seaborn sqlalchemy pymysql
+```
 
-3. Run the Jupyter Notebook
+3. Set Database Environment Variables (for MySQL loading)
+```bash
+set DB_USER=root
+set DB_PASSWORD=your_password
+set DB_HOST=localhost
+set DB_PORT=3306
+set DB_NAME=customer_behavior
+```
 
-Open the notebook and execute the cells to perform EDA and cleaning.
+4. Run the Jupyter Notebook
 
-4. Execute SQL Queries
+Open `Customer_Shopping_Behavior_Analysis.ipynb` and execute the cells to perform EDA, cleaning, and load the data into MySQL.
 
-Import the cleaned dataset into:
+5. Execute SQL Queries
 
-PostgreSQL or
+Import the cleaned dataset into PostgreSQL or MySQL, then run `Customer_Behavior_SQL_Queries.sql`.
 
-MySQL or
+6. Open the Power BI File
 
-SQL Server
+Open `Customer Behavior.pbix` in Power BI Desktop.
 
-Then run SQL scripts from the /sql folder.
+7. View the Final Report
 
-5. Open the Power BI File
-
-Open dashboard.pbix in Power BI Desktop.
-
-6. View the Final Report
-
-Open the Gamma PPT link or file included in the repository.
+Open `Customer Shopping Behavior Analysis.pdf` included in the repository.
 
 📬 Contact
 
@@ -136,6 +143,6 @@ For any queries or collaboration opportunities:
 
 Aditya Singh
 
-Email: adityasingh0770@outlook.com
+Email: adityasingh.sm2003@gmail.com
 
-LinkedIn: https://www.linkedin.com/in/adityasingh-it/
+LinkedIn: https://www.linkedin.com/in/aditsyntax/
